@@ -1,0 +1,35 @@
+/* 무신사 컬러 툴팁 스타일 */
+#musinsa-color-tooltip {
+  position: absolute;
+  z-index: 2147483647; /* 최상위 레이어 */
+  top: 0;
+  left: 0;
+
+  max-width: 260px;
+  padding: 6px 10px;
+  border-radius: 6px;
+
+  background: rgba(30, 30, 30, 0.92);
+  color: #fff;
+  font-size: 12px;
+  font-family: 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  word-break: keep-all;
+  white-space: normal;
+  text-align: center;
+
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+
+  pointer-events: none;
+  user-select: none;
+
+  opacity: 0;
+  transform: translateY(-4px);
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+#musinsa-color-tooltip.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
